@@ -6,7 +6,6 @@ services:
     ports:
       - "9094:9094"
     environment:
-      - KAFKA_SCHEMA_REGISTRY_URL=schema-registry:8081
       - KAFKA_ENABLE_KRAFT=yes
       - ALLOW_PLAINTEXT_LISTENER=yes
       - KAFKA_CFG_NODE_ID=0
@@ -31,7 +30,6 @@ services:
     ports:
       - "9095:9094"
     environment:
-      - KAFKA_SCHEMA_REGISTRY_URL=schema-registry:8081
       - KAFKA_ENABLE_KRAFT=yes
       - ALLOW_PLAINTEXT_LISTENER=yes
       - KAFKA_CFG_NODE_ID=1
@@ -56,7 +54,6 @@ services:
     ports:
       - "9096:9094"
     environment:
-      - KAFKA_SCHEMA_REGISTRY_URL=schema-registry:8081
       - KAFKA_ENABLE_KRAFT=yes
       - ALLOW_PLAINTEXT_LISTENER=yes
       - KAFKA_CFG_NODE_ID=2
