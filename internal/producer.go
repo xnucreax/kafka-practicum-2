@@ -21,6 +21,8 @@ type ProducerParams struct {
 func RunProducer(ctx context.Context, p ProducerParams) error {
 	producer, err := kafka.NewProducer(&kafka.ConfigMap{
 		"bootstrap.servers": p.BootstrapServers,
+		"acks":              "all",
+		"retries":           3,
 	})
 	if err != nil {
 		return err
