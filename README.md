@@ -1,2 +1,5 @@
-// Создать с партициями
-kafka-topics.sh --create --topic my-topic --partitions 5 --replication-factor 2 --bootstrap-server localhost:9092
+Запуск: make run
+
+В internal/*.go лежит рабочий код. Где лежат продьюсер и консьюмеры понятно из названий файлов
+
+Проверить работу можно, выполнив "docker logs kafka-practicum-service-1" и "docker logs kafka-practicum-service-2" (для каждой из реплик) и увидев, что сообщения отправляются, увидеть ID продьюсеров (рандомно назначается при старте сервиса), увидеть сообщения, увидеть размер батчей. Все в логах
